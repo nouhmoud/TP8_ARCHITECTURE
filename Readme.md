@@ -1,0 +1,1 @@
+![tp8h2.PNG](demo/src/images/tp8h2.PNG)![tp8xml.PNG](demo/src/images/tp8xml.PNG)![tp8swagger.PNG](demo/src/images/tp8swagger.PNG)![tp8PUT.PNG](demo/src/images/tp8PUT.PNG)![tp8post.PNG](demo/src/images/tp8post.PNG)![tp8getId.PNG](demo/src/images/tp8getId.PNG)![tp8get.PNG](demo/src/images/tp8get.PNG)![tp8delete.PNG](demo/src/images/tp8delete.PNG)
